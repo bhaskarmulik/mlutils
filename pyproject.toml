@@ -1,13 +1,44 @@
 [build-system]
-requires = ["setuptools"]
+requires = ["setuptools>=80", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "mlutils"
 version = "0.1.0"
-dependencies = [
-    "pytest>=9.0.2",
+description = "A collection of reusable machine learning utilities."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Bhaskar Mulik" }
 ]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/bhaskarmulik/mlutils"
+Repository = "https://github.com/bhaskarmulik/mlutils"
+Issues = "https://github.com/bhaskarmulik/mlutils/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
 
 [tool.setuptools.packages.find]
-include = ["viz*", "features_handling*"]
+where = ["src"]
+include = ["mlutils*"]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.4",
+  "ruff>=0.12",
+  "mypy>=1.17",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
