@@ -8,3 +8,6 @@ version = "0.1.0"
 dependencies = [
     "pytest>=9.0.2",
 ]
+
+[tool.setuptools.packages.find]
+include = ["viz*", "features_handling*"]
