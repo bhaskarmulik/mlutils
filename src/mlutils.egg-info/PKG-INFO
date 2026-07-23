@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: mlutils
+Version: 0.1.0
+Summary: A collection of reusable machine learning utilities.
+Author: Bhaskar Mulik
+License: MIT
+Project-URL: Homepage, https://github.com/bhaskarmulik/mlutils
+Project-URL: Repository, https://github.com/bhaskarmulik/mlutils
+Project-URL: Issues, https://github.com/bhaskarmulik/mlutils/issues
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: tomli-w>=1.2.0
